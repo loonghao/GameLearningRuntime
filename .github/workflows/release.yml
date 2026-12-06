@@ -55,7 +55,7 @@ jobs:
         with:
           persist-credentials: false
           ref: ${{ needs.release-please.outputs.tag_name }}
-      - uses: loonghao/vx@2589de6521c6bc07cd174b2a4089dd63f4df0fc1 # vx-v0.9.37
+      - uses: loonghao/vx@7e21e86914cc70ad3204a426f43745770d0ba378 # vx-v0.9.39
         with:
           version: "0.9.30"
           github-token: ${{ github.token }}
@@ -84,7 +84,7 @@ jobs:
           persist-credentials: false
           ref: ${{ needs.release-please.outputs.tag_name }}
       - name: Install the pinned vx toolchain
-        uses: loonghao/vx@2589de6521c6bc07cd174b2a4089dd63f4df0fc1 # vx-v0.9.37
+        uses: loonghao/vx@7e21e86914cc70ad3204a426f43745770d0ba378 # vx-v0.9.39
         with:
           version: "0.9.30"
           github-token: ${{ github.token }}
@@ -161,7 +161,7 @@ jobs:
           persist-credentials: false
           ref: ${{ needs.release-please.outputs.tag_name }}
       - name: Install the pinned vx toolchain
-        uses: loonghao/vx@2589de6521c6bc07cd174b2a4089dd63f4df0fc1 # vx-v0.9.37
+        uses: loonghao/vx@7e21e86914cc70ad3204a426f43745770d0ba378 # vx-v0.9.39
         with:
           version: "0.9.30"
           github-token: ${{ github.token }}
