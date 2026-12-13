@@ -38,7 +38,7 @@ dependencies = [
 
 [project.optional-dependencies]
 cua = [
-  "Pillow>=11,<13",
+  "Pillow>=11,<14",
 ]
 torch = [
   "torch>=2.8",
