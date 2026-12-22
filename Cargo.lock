@@ -483,7 +483,7 @@ dependencies = [
 
 [[package]]
 name = "glr-cli"
-version = "0.26.0" # x-release-please-version
+version = "0.26.0"
 dependencies = [
  "axum",
  "clap",
@@ -508,7 +508,7 @@ dependencies = [
 
 [[package]]
 name = "glr-host"
-version = "0.26.0" # x-release-please-version
+version = "0.26.0"
 dependencies = [
  "base64",
  "serde",
@@ -519,7 +519,7 @@ dependencies = [
 
 [[package]]
 name = "glr-recording"
-version = "0.26.0" # x-release-please-version
+version = "0.26.0"
 dependencies = [
  "parking_lot",
  "serde",
@@ -1173,9 +1173,9 @@ dependencies = [
 
 [[package]]
 name = "rustls"
-version = "0.23.43"
+version = "0.23.49"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0283386ce02abc0151e1761d08802dfe86c173b0b494af5cbc086574e453da06"
+checksum = "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f"
 dependencies = [
  "once_cell",
  "ring",
