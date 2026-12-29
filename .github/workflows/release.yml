@@ -55,9 +55,9 @@ jobs:
         with:
           persist-credentials: false
           ref: ${{ needs.release-please.outputs.tag_name }}
-      - uses: loonghao/vx@2589de6521c6bc07cd174b2a4089dd63f4df0fc1 # vx-v0.9.37
+      - uses: vx-org/vx@b09980f7592946d0206a01e7063594b4a892d4a9 # v0.9.42
         with:
-          version: "0.9.30"
+          version: "0.9.42"
           github-token: ${{ github.token }}
           tools: "node just"
           cache: "true"
@@ -84,9 +84,9 @@ jobs:
           persist-credentials: false
           ref: ${{ needs.release-please.outputs.tag_name }}
       - name: Install the pinned vx toolchain
-        uses: loonghao/vx@2589de6521c6bc07cd174b2a4089dd63f4df0fc1 # vx-v0.9.37
+        uses: vx-org/vx@b09980f7592946d0206a01e7063594b4a892d4a9 # v0.9.42
         with:
-          version: "0.9.30"
+          version: "0.9.42"
           github-token: ${{ github.token }}
           tools: "uv just rust dotnet"
           cache: "true"
@@ -161,9 +161,9 @@ jobs:
           persist-credentials: false
           ref: ${{ needs.release-please.outputs.tag_name }}
       - name: Install the pinned vx toolchain
-        uses: loonghao/vx@2589de6521c6bc07cd174b2a4089dd63f4df0fc1 # vx-v0.9.37
+        uses: vx-org/vx@b09980f7592946d0206a01e7063594b4a892d4a9 # v0.9.42
         with:
-          version: "0.9.30"
+          version: "0.9.42"
           github-token: ${{ github.token }}
           tools: "uv just rust dotnet"
           cache: "true"
